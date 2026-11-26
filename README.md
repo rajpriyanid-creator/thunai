@@ -4,7 +4,7 @@
 ### Resilience-Aware, Human-Authorised Flood Rescue Coordination
 
 [![Track: Disaster Management](https://img.shields.io/badge/Track-Disaster%20Management-blue.svg?style=for-the-badge)](https://github.com/rajpriyanid-creator/thunai)
-[![Event: K! Hacks 4.0](https://img.shields.io/badge/Event-K!%20Hacks%204.0%20(CEG)-darkgreen.svg?style=for-the-badge)](https://github.com/rajpriyanid-creator/thunai)
+[![Event: K! Hacks 4.0](https://img.shields.io/badge/Event-K!%20Hacks%204.0%20(CEG)-darkgreen.svg?style=for-the-badge)](https://k-hacks.kurukshetraceg.org.in/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
 [![Accessibility: WCAG AA](https://img.shields.io/badge/Accessibility-WCAG%20AA-orange.svg?style=for-the-badge)](research/03_regulatory_compliance.md)
 [![Simulation: Verified](https://img.shields.io/badge/Plan%20Resilience%20Score-85.3%25-brightgreen.svg?style=for-the-badge)](simulation/resilience_results.md)
@@ -162,6 +162,8 @@ $$P_i(t) = 0.25 M_i + 0.20 B_i + 0.10 A_i + 0.10 D_i + 0.25 H_i(t) + 0.10 W_i(t)
 
 ## 👥 Team Neon — College of Engineering Guindy (Anna University)
 
+- **Event**: [K! Hacks 4.0](https://k-hacks.kurukshetraceg.org.in/) · Kurukshetra '26, CEG Tech Forum (CTF), Anna University
+- **Track**: Disaster Management
 - **Rajpriyan S** — Team Lead / Backend & Optimization (`CSE III`, CEG Anna University)
 - **Jeevananthan K** — Team Member / Systems & Full Stack (`CSE III`, CEG Anna University)
 

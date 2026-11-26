@@ -1,6 +1,7 @@
 # Slide-by-Slide Content (K! Hacks 4.0 Official 8-Slide Template)
 
 ## Slide 1 — Title
+- **Event**: [K! Hacks 4.0](https://k-hacks.kurukshetraceg.org.in/) (Kurukshetra, CEG Tech Forum)
 - **Team Name**: Neon
 - **College Name**: College of Engineering Guindy, Anna University, Chennai
 - **Problem Track**: Disaster Management
