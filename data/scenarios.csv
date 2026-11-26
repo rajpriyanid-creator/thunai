@@ -1,0 +1,7 @@
+scenario_id,name,disruption_type,blocked_edge_ids,failed_resource_ids,shelter_capacity_override_id,shelter_capacity_override_free_beds,additional_demand_count,description
+SC01,NORMAL_BASELINE,NONE,,,,,0,No injected disruption. Baseline reference case.
+SC02,ROAD_BLOCKED,ROAD_FAILURE,R04,,,,0,One synthetic connector is blocked; affected routes must be recomputed.
+SC03,BOAT_DOWN,RESOURCE_FAILURE,,BOAT-02,,,0,One boat is unavailable; freeze completed/en-route work and replan open work.
+SC04,SHELTER_FULL,SHELTER_CAPACITY,,,SHELTER-01,0,0,Shelter 01 becomes full after the initial plan.
+SC05,PLUS_20_PERCENT_DEMAND,DEMAND_SURGE,,,,,6,Six additional synthetic households are introduced (20% of the base 30). See additional_demand_plus20pct.csv.
+SC06,COMBINED_FAILURE,COMBINED,R04,BOAT-02,SHELTER-01,0,6,"Combined road, boat, shelter and demand disruptions. This is a stress test, not a reconstruction of Michaung."

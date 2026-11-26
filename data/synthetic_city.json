@@ -1,0 +1,214 @@
+{
+  "metadata": {
+    "label": "SIMULATED DATA \u2014 NOT REAL INCIDENT DATA",
+    "purpose": "Demonstrate priority scoring, allocation and resilience computation.",
+    "seed": 20261217,
+    "notes": "Zones are fictional names inspired by flood-prone Chennai topography. Do not present as real addresses."
+  },
+  "households": [
+    {
+      "id": "H-01",
+      "zone": "Z1",
+      "floor": "ground",
+      "size": 4,
+      "vuln": [
+        "elderly_alone"
+      ],
+      "medical_powered": false,
+      "water_depth_cm": 60,
+      "waiting_min": 20
+    },
+    {
+      "id": "H-02",
+      "zone": "Z1",
+      "floor": "ground",
+      "size": 3,
+      "vuln": [
+        "mobility"
+      ],
+      "medical_powered": false,
+      "water_depth_cm": 45,
+      "waiting_min": 35
+    },
+    {
+      "id": "H-03",
+      "zone": "Z1",
+      "floor": "first",
+      "size": 5,
+      "vuln": [
+        "infant"
+      ],
+      "medical_powered": false,
+      "water_depth_cm": 30,
+      "waiting_min": 10
+    },
+    {
+      "id": "H-04",
+      "zone": "Z2",
+      "floor": "ground",
+      "size": 2,
+      "vuln": [
+        "mobility",
+        "elderly_alone"
+      ],
+      "medical_powered": true,
+      "water_depth_cm": 70,
+      "waiting_min": 40
+    },
+    {
+      "id": "H-05",
+      "zone": "Z2",
+      "floor": "ground",
+      "size": 6,
+      "vuln": [],
+      "medical_powered": false,
+      "water_depth_cm": 50,
+      "waiting_min": 15
+    },
+    {
+      "id": "H-06",
+      "zone": "Z2",
+      "floor": "first",
+      "size": 3,
+      "vuln": [
+        "mobility"
+      ],
+      "medical_powered": false,
+      "water_depth_cm": 40,
+      "waiting_min": 25
+    },
+    {
+      "id": "H-07",
+      "zone": "Z3",
+      "floor": "ground",
+      "size": 4,
+      "vuln": [
+        "elderly_alone"
+      ],
+      "medical_powered": false,
+      "water_depth_cm": 55,
+      "waiting_min": 30
+    },
+    {
+      "id": "H-08",
+      "zone": "Z3",
+      "floor": "ground",
+      "size": 2,
+      "vuln": [
+        "medical_powered"
+      ],
+      "medical_powered": true,
+      "water_depth_cm": 65,
+      "waiting_min": 45
+    },
+    {
+      "id": "H-09",
+      "zone": "Z3",
+      "floor": "first",
+      "size": 5,
+      "vuln": [
+        "infant"
+      ],
+      "medical_powered": false,
+      "water_depth_cm": 25,
+      "waiting_min": 5
+    },
+    {
+      "id": "H-10",
+      "zone": "Z4",
+      "floor": "ground",
+      "size": 3,
+      "vuln": [
+        "mobility"
+      ],
+      "medical_powered": false,
+      "water_depth_cm": 50,
+      "waiting_min": 20
+    }
+  ],
+  "resources": [
+    {
+      "id": "R-BOAT-01",
+      "type": "boat",
+      "capacity": 8,
+      "wheelchair_slots": 0,
+      "stretcher_slots": 0,
+      "max_depth_cm": 150,
+      "status": "available"
+    },
+    {
+      "id": "R-BOAT-02",
+      "type": "boat",
+      "capacity": 8,
+      "wheelchair_slots": 0,
+      "stretcher_slots": 0,
+      "max_depth_cm": 150,
+      "status": "available"
+    },
+    {
+      "id": "R-TRUCK-01",
+      "type": "high_clearance_truck",
+      "capacity": 12,
+      "wheelchair_slots": 1,
+      "stretcher_slots": 0,
+      "max_depth_cm": 80,
+      "status": "available"
+    },
+    {
+      "id": "R-VAN-01",
+      "type": "accessible_van",
+      "capacity": 4,
+      "wheelchair_slots": 2,
+      "stretcher_slots": 1,
+      "max_depth_cm": 40,
+      "status": "available"
+    },
+    {
+      "id": "R-AMB-01",
+      "type": "ambulance",
+      "capacity": 3,
+      "wheelchair_slots": 0,
+      "stretcher_slots": 1,
+      "max_depth_cm": 35,
+      "status": "available"
+    },
+    {
+      "id": "R-TEAM-01",
+      "type": "volunteer_team",
+      "capacity": 4,
+      "wheelchair_slots": 0,
+      "stretcher_slots": 0,
+      "max_depth_cm": 50,
+      "status": "available"
+    }
+  ],
+  "shelters": [
+    {
+      "id": "S-01",
+      "beds": 50,
+      "reserved_beds": 12,
+      "ramp": true,
+      "power_backup": true,
+      "family_space": true,
+      "status": "open"
+    },
+    {
+      "id": "S-02",
+      "beds": 20,
+      "reserved_beds": 5,
+      "ramp": false,
+      "power_backup": false,
+      "family_space": false,
+      "status": "open"
+    },
+    {
+      "id": "S-03",
+      "beds": 80,
+      "reserved_beds": 30,
+      "ramp": true,
+      "power_backup": true,
+      "family_space": true,
+      "status": "open"
+    }
+  ]
+}

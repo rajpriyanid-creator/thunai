@@ -1,0 +1,11 @@
+test_id,rule_id,case_name,proposal,expected_outcome,expected_reason
+VAL-01,R1,wrong_vehicle_capability,Assign standard boat to a stretcher-only patient without transfer equipment.,BLOCK,Resource capability profile does not satisfy the required transport capability.
+VAL-02,R2,passenger_capacity_exceeded,Assign 7 occupants to a 6-seat boat in one trip.,BLOCK,Passenger capacity exceeded.
+VAL-03,R3,unverified_or_blocked_route,Route road vehicle across edge R04 when the edge is blocked in the active scenario.,BLOCK,Route is not passable for this vehicle and current verified road state.
+VAL-04,R4,inaccessible_shelter,Assign a wheelchair user to SHELTER-03 without an approved accessible transfer arrangement.,BLOCK,Shelter capability does not meet accessibility need.
+VAL-05,R5,resource_double_booking,Assign BOAT-01 to two simultaneous trips with overlapping time windows.,BLOCK,Resource is not available for overlapping assignments.
+VAL-06,R6,unsafe_time_window,Pickup ETA occurs after the household latest-safe-pickup deadline.,BLOCK_OR_ESCALATE,Time window missed; requires officer review and alternative plan.
+VAL-07,R7,lower_priority_served_first,Serve a lower-priority household while a higher-priority household has a feasible compatible assignment.,FLAG_FOR_REVIEW,Priority consistency exception or documented operational reason required.
+VAL-08,R8,missing_human_approval,Change assignment status to DISPATCHED without an authorised approver.,BLOCK,No dispatch status transition without recorded officer approval.
+VAL-09,R9,stale_road_or_shelter_data,Use road or shelter state whose last-updated age exceeds the configured freshness threshold.,BLOCK_OR_CONFIRM,Stale data must be visibly flagged and confirmed before use.
+VAL-10,CONTROL,valid_authorised_assignment,"Compatible resource, within capacity/time window, verified passable route, suitable shelter, unique assignment and valid officer approval.",ALLOW,All hard constraints pass; action is still auditable.

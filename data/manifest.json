@@ -1,0 +1,23 @@
+{
+  "project": "THUNAI",
+  "prepared_on": "2026-11-26",
+  "status": "RESEARCH_AND_SYNTHETIC_FIXTURES_ONLY",
+  "households_base": 30,
+  "mobility_limited": 8,
+  "elderly_alone": 4,
+  "powered_medical_support": 3,
+  "infant_present": 3,
+  "resources_total": 7,
+  "vehicles": 5,
+  "foot_teams": 2,
+  "shelters": 3,
+  "road_edges": 20,
+  "scenarios": 6,
+  "benchmark_slots": 900,
+  "benchmark_status": "NOT_RUN",
+  "measured_performance_results_included": false,
+  "geospatial_realism": false,
+  "personal_data_included": false,
+  "waterway_edges": 6,
+  "additional_households": 6
+}

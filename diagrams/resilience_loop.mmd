@@ -1,0 +1,11 @@
+flowchart LR
+    P["Generate plan"] --> T["Test against scenarios"]
+    T --> S["Compute Resilience Score"]
+    S --> D{"Acceptable?"}
+    D -- yes --> A["Send to officer for approval"]
+    D -- no --> R["Replan with stability penalty"]
+    R --> T
+    A --> X["Disruption occurs"]
+    X --> F["Freeze en-route assignments"]
+    F --> I["Invalidate affected assignments"]
+    I --> R

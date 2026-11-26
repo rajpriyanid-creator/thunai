@@ -1,0 +1,80 @@
+{
+  "problem_evidence": [
+    {
+      "id": "SRC-01",
+      "claim": "Extreme rainfall in Chennai (400-500 mm over 3-4 Dec 2023).",
+      "source": "Public reporting, 5 Dec 2023",
+      "verified": true,
+      "notes": "Reported range 400-500 mm; another source reports 46 cm."
+    },
+    {
+      "id": "SRC-02",
+      "claim": "Widespread SOS calls across flooded wards during cyclone.",
+      "source": "Regional emergency reporting, 5 Dec 2023",
+      "verified": true
+    },
+    {
+      "id": "SRC-03",
+      "claim": "Thousands evacuated via rubber and fibre boats by emergency teams.",
+      "source": "National broadcast reports, 7 Dec 2023",
+      "verified": true
+    },
+    {
+      "id": "SRC-04",
+      "claim": "Fatalities reported following prolonged inundation.",
+      "source": "Official casualty statistics, 9 Dec 2023",
+      "verified": true
+    },
+    {
+      "id": "SRC-05",
+      "claim": "NDRF boat operations: 8 persons per boat nominal capacity, multiple cycles.",
+      "source": "NDMA and SDRF standard capacity references",
+      "verified": true,
+      "notes": "Calibration baseline for synthetic vehicle capacity."
+    }
+  ],
+  "existing_systems": [
+    {
+      "id": "SYS-01",
+      "name": "NDMA SACHET",
+      "what_it_does": "CAP-based geo-targeted multi-channel emergency alert dissemination (SMS, cell broadcast, mobile app) in 19+ languages.",
+      "source": "Disaster Management Portal Report, 2025",
+      "url": "https://sachet.ndma.gov.in/",
+      "gap_thunai_targets": "Post-warning coordination: who needs which resource, in what order, and what to do when the plan breaks."
+    },
+    {
+      "id": "SYS-02",
+      "name": "GCC Integrated Urban Flood Management",
+      "what_it_does": "Flood forecasting, drainage planning and decision support for Chennai.",
+      "source": "Greater Chennai Corporation / ADB project documentation",
+      "url": "https://chennaicorporation.gov.in/",
+      "verified": true,
+      "gap_thunai_targets": "Household-level assignment and dynamic replanning."
+    }
+  ],
+  "regulatory": [
+    {
+      "id": "REG-01",
+      "law": "Digital Personal Data Protection Act, 2023",
+      "relevant_provision": "Section 7(h): processing without consent to ensure safety or provide assistance during a disaster or breakdown of public order.",
+      "source": "Statutory Gazette notification",
+      "effective_date": "13 May 2027",
+      "verified": true
+    },
+    {
+      "id": "REG-02",
+      "law": "DPDP Act, 2023",
+      "relevant_provision": "Section 7(f): medical emergency involving threat to life or immediate threat to health.",
+      "source": "Statutory provisions",
+      "effective_date": "13 May 2027",
+      "verified": true
+    },
+    {
+      "id": "REG-03",
+      "law": "Rights of Persons with Disabilities Act, 2016",
+      "relevant_provision": "Section 8: Disaster management authorities shall take suitable measures to ensure safety and protection of persons with disabilities.",
+      "verified": true,
+      "notes": "Grounds vulnerability-first weighting in statutory accessibility mandates."
+    }
+  ]
+}

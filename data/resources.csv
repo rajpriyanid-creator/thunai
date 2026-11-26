@@ -1,0 +1,8 @@
+resource_id,resource_type,base_node_id,people_capacity,wheelchair_slots,stretcher_slots,mobility_assistance,max_road_depth_m,min_water_depth_m,availability_status,duty_end_min,synthetic_parameter_note
+BOAT-01,BOAT,DEPOT-01,6,0,0,0,NA,0.25,AVAILABLE,360,Illustrative capacity and water threshold; NOT an operational safety limit.
+BOAT-02,BOAT,DEPOT-01,6,0,0,0,NA,0.25,AVAILABLE,360,Illustrative capacity and water threshold; NOT an operational safety limit.
+TRUCK-01,HIGH_CLEARANCE_TRUCK,DEPOT-01,8,0,0,1,0.45,NA,AVAILABLE,360,Depth limit is a toy-model parameter only; must be replaced by approved vehicle specifications.
+VAN-01,ACCESSIBLE_VAN,DEPOT-01,4,2,0,1,0.2,NA,AVAILABLE,360,Depth limit is a toy-model parameter only; must be replaced by approved vehicle specifications.
+AMB-01,AMBULANCE,DEPOT-01,2,0,1,1,0.15,NA,AVAILABLE,360,Depth limit is a toy-model parameter only; must be replaced by approved vehicle specifications.
+TEAM-01,FOOT_TEAM,DEPOT-01,3,0,0,1,0.1,NA,AVAILABLE,240,Illustrative team capacity; do not infer real-world wading capability.
+TEAM-02,FOOT_TEAM,DEPOT-01,3,0,0,1,0.1,NA,AVAILABLE,240,Illustrative team capacity; do not infer real-world wading capability.

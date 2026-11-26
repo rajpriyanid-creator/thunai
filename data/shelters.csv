@@ -1,0 +1,4 @@
+shelter_id,node_id,bed_capacity,occupied_beds,reserved_beds,ramp_access,powered_medical_backup,family_space,women_safe_area,status,last_updated_min_ago,scenario_notes
+SHELTER-01,N10,16,4,0,1,1,1,1,OPEN,3,SIMULATED; accessible + power backup.
+SHELTER-02,N11,8,2,0,1,0,1,1,OPEN,5,"SIMULATED; small accessible shelter, no power backup."
+SHELTER-03,N12,24,5,0,0,1,1,1,OPEN,8,SIMULATED; large shelter without ramp access.

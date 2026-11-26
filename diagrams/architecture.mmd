@@ -1,0 +1,8 @@
+flowchart TD
+    A["Intake: Tamil voice, text, volunteer entry, simulated SMS"] --> B["Understanding: STT, extraction, landmark grounding, dedupe"]
+    B --> C["Emergency intelligence: household registry, priority engine"]
+    C --> D["Optimisation: OR-Tools, capability matching, flood-aware routing"]
+    D --> E["Chaos Engine + Rule Validator: scenarios, replanning, constraints"]
+    E --> F["Human-authorised dispatch: dashboard, approve/modify, audit log"]
+    F --> G["Response verification: status chain, shelter check-in, fairness audit"]
+    G -. new events .-> C

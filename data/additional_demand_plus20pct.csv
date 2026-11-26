@@ -1,0 +1,7 @@
+household_id,zone_id,node_id,occupants,floor_level,mobility_limited,elderly_alone,powered_medical_support,infant_present,water_inside_home,water_depth_m,water_rise_cm_per_hr,waiting_minutes,M_medical,B_mobility,A_age,D_dependents,H_hazard,W_waiting,priority_score_raw,priority_category,critical_override_applied,location_status,consent_status,data_freshness_min
+H31,ZONE-A,N04,2,GROUND,1,0,0,0,0,0.3,4,10,0.0,1.0,0.0,0.0,0.62,0.08,0.363,MEDIUM,0,SIMULATED_NODE_ONLY,SYNTHETIC_FIXTURE,1
+H32,ZONE-B,N06,1,FIRST,0,1,0,0,0,0.5,6,20,0.0,0.0,1.0,0.5,0.74,0.17,0.352,MEDIUM,0,SIMULATED_NODE_ONLY,SYNTHETIC_FIXTURE,8
+H33,ZONE-C,N08,3,GROUND,0,0,1,0,1,0.7,12,15,1.0,0.0,0.0,0.0,0.89,0.12,0.4845,CRITICAL,1,SIMULATED_NODE_ONLY,SYNTHETIC_FIXTURE,3
+H34,ZONE-D,N10,2,GROUND,1,0,0,0,0,0.4,8,35,0.0,1.0,0.0,0.0,0.71,0.29,0.4065,MEDIUM,0,SIMULATED_NODE_ONLY,SYNTHETIC_FIXTURE,3
+H35,ZONE-A,N12,4,FIRST,0,0,0,1,0,0.35,5,25,0.0,0.0,1.0,0.5,0.66,0.21,0.336,MEDIUM,0,SIMULATED_NODE_ONLY,SYNTHETIC_FIXTURE,8
+H36,ZONE-B,N02,2,SECOND,0,0,0,0,0,0.6,10,40,0.0,0.0,0.0,0.0,0.82,0.33,0.238,LOW,0,SIMULATED_NODE_ONLY,SYNTHETIC_FIXTURE,2

@@ -1,0 +1,42 @@
+flowchart TD
+    subgraph Intake["1. Distress Intake & Understanding"]
+        A["Tamil / Tanglish SOS Voice & Text"] --> B["VoiceBridge STT + Dialect Normalization"]
+        B --> C["Structured Need Extraction & Landmark Grounding"]
+        C --> D["Duplicate Detection & Household Merge"]
+    end
+
+    subgraph Intelligence["2. Emergency Intelligence"]
+        D --> E["Priority Engine"]
+        E --> F["Vulnerability Scoring P_i(t) = 0.25M + 0.20B + 0.10A + 0.10D + 0.25H + 0.10W"]
+        F --> G{"Override Check: M=1 & Water Rising?"}
+        G -- Yes --> H["Critical Priority Override"]
+        G -- No --> I["Standard Priority Tier"]
+    end
+
+    subgraph Allocation["3. Optimization & Validation"]
+        H --> J["Google OR-Tools Allocation & Routing Engine"]
+        I --> J
+        J --> K["Vehicle & Shelter Capability Matching"]
+        K --> L["Rule Validator: 9 Hard Safety Invariants"]
+    end
+
+    subgraph Resilience["4. Chaos Testing & Replanning"]
+        L --> M["Chaos Engine Scenario Injection"]
+        M --> N{"Disruption Detected?"}
+        N -- Road/Boat/Shelter Failure --> O["Freeze Active En-Route Rescues & Replan Open Work"]
+        O --> L
+        N -- Feasible Plan --> P["Plan Resilience Score Computed"]
+    end
+
+    subgraph Dispatch["5. Human-Authorised Dispatch & Verification"]
+        P --> Q["Dispatcher Dashboard Review"]
+        Q --> R{"Officer Approval"}
+        R -- Approved --> S["Dispatch Order Issued & Logged in Audit Trail"]
+        R -- Rejected / Modified --> Q
+        S --> T["En-Route Tracking & Responder Arrival"]
+        T --> U["Rescue Completed"]
+        U --> V["Shelter Check-In Confirmed"]
+        V --> W["Incident Closed"]
+        T -. Route Blocked / Field Failure .-> X["Flag Affected Work & Trigger Rolling Replan"]
+        X --> O
+    end
